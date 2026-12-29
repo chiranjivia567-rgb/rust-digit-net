@@ -1,0 +1,8 @@
+[package]
+name = "p002-k-nearest-neighbours"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Classifies fruit by looking at the most similar examples"
+
+[dependencies]
