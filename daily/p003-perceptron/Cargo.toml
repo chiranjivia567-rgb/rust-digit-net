@@ -1,0 +1,8 @@
+[package]
+name = "p003-perceptron"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Teaches a single neuron logic gates, and shows why XOR needs more than one"
+
+[dependencies]
