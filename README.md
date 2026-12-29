@@ -65,10 +65,14 @@ The random seed is fixed, so results are the same on every run.
 ## Tests
 
 ```bash
-cargo test
+cargo test --release --workspace
 ```
 
 One test compares the backpropagation gradients with numerical estimates, to check that the maths is right.
+
+## Daily projects
+
+The `daily/` folder holds a growing series of small AI programs, from linear regression up to transformers. See the [roadmap](ROADMAP.md) for the full list and progress.
 
 ## Limits
 

@@ -6,3 +6,6 @@ rust-version = "1.85"
 description = "A small neural network that recognises digits, written from scratch in Rust"
 
 [dependencies]
+
+[workspace]
+members = ["daily/*"]
