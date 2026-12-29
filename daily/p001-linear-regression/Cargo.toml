@@ -1,0 +1,8 @@
+[package]
+name = "p001-linear-regression"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Fits a straight line to noisy data with gradient descent"
+
+[dependencies]
