@@ -1,0 +1,8 @@
+[package]
+name = "p005-naive-bayes"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A spam filter that learns from word counts and explains its decisions"
+
+[dependencies]

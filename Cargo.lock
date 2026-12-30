@@ -19,5 +19,9 @@ name = "p004-k-means"
 version = "0.1.0"
 
 [[package]]
+name = "p005-naive-bayes"
+version = "0.1.0"
+
+[[package]]
 name = "rust-digit-net"
 version = "0.1.0"
