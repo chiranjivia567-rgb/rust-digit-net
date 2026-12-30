@@ -13,7 +13,7 @@ cargo run --release -p p001-linear-regression
 - [x] [`p001-linear-regression`](daily/p001-linear-regression): Fit a line with gradient descent (2026-12-29)
 - [x] [`p002-k-nearest-neighbours`](daily/p002-k-nearest-neighbours): Classify by similarity (2026-12-29)
 - [x] [`p003-perceptron`](daily/p003-perceptron): One neuron, logic gates and the XOR problem (2026-12-29)
-- [ ] `p004-k-means`: Group points without labels
+- [x] [`p004-k-means`](daily/p004-k-means): Group points without labels (2026-12-30)
 - [ ] `p005-naive-bayes`: Spam filter using word counts
 - [ ] `p006-logistic-regression`: Predict yes or no with a probability
 

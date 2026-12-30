@@ -15,5 +15,9 @@ name = "p003-perceptron"
 version = "0.1.0"
 
 [[package]]
+name = "p004-k-means"
+version = "0.1.0"
+
+[[package]]
 name = "rust-digit-net"
 version = "0.1.0"

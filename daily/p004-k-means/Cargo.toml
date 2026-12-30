@@ -1,0 +1,8 @@
+[package]
+name = "p004-k-means"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Finds groups in unlabelled points, and works out how many groups there are"
+
+[dependencies]
