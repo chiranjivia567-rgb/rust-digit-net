@@ -1,0 +1,8 @@
+[package]
+name = "p006-logistic-regression"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Predicts the probability of passing an exam, checked against the true odds"
+
+[dependencies]

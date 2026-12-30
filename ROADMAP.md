@@ -15,7 +15,7 @@ cargo run --release -p p001-linear-regression
 - [x] [`p003-perceptron`](daily/p003-perceptron): One neuron, logic gates and the XOR problem (2026-12-29)
 - [x] [`p004-k-means`](daily/p004-k-means): Group points without labels (2026-12-30)
 - [x] [`p005-naive-bayes`](daily/p005-naive-bayes): Spam filter using word counts (2026-12-30)
-- [ ] `p006-logistic-regression`: Predict yes or no with a probability
+- [x] [`p006-logistic-regression`](daily/p006-logistic-regression): Predict yes or no with a probability (2026-12-30)
 
 ## Level 2: Classic algorithms
 
