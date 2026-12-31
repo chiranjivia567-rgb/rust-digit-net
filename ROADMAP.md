@@ -19,7 +19,7 @@ cargo run --release -p p001-linear-regression
 
 ## Level 2: Classic algorithms
 
-- [ ] `p007-decision-tree`: Learn a set of if/else questions
+- [x] [`p007-decision-tree`](daily/p007-decision-tree): Learn a set of if/else questions (2026-12-31)
 - [ ] `p008-markov-text`: Generate text from word pairs
 - [ ] `p009-tic-tac-toe-minimax`: A player that never loses
 - [ ] `p010-pca`: Reduce dimensions with power iteration
