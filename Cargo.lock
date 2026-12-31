@@ -35,5 +35,9 @@ name = "p008-markov-text"
 version = "0.1.0"
 
 [[package]]
+name = "p009-tic-tac-toe-minimax"
+version = "0.1.0"
+
+[[package]]
 name = "rust-digit-net"
 version = "0.1.0"
