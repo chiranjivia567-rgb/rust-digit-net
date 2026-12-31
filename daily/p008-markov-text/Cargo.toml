@@ -1,0 +1,8 @@
+[package]
+name = "p008-markov-text"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A Markov chain that writes new sentences from pairs of neighbouring words"
+
+[dependencies]
