@@ -1,0 +1,8 @@
+[package]
+name = "p012-genetic-algorithm"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A genetic algorithm that packs a knapsack, checked against the exact best answer"
+
+[dependencies]
