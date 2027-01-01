@@ -1,0 +1,8 @@
+[package]
+name = "p010-pca"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Principal component analysis with power iteration, squeezing eight exam marks into two numbers"
+
+[dependencies]
