@@ -1,0 +1,8 @@
+[package]
+name = "p011-a-star"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A* search for the cheapest path through mazes and muddy fields, compared with other searches"
+
+[dependencies]

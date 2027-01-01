@@ -23,7 +23,7 @@ cargo run --release -p p001-linear-regression
 - [x] [`p008-markov-text`](daily/p008-markov-text): Generate text from word pairs (2026-12-31)
 - [x] [`p009-tic-tac-toe-minimax`](daily/p009-tic-tac-toe-minimax): A player that never loses (2026-12-31)
 - [x] [`p010-pca`](daily/p010-pca): Reduce dimensions with power iteration (2027-01-01)
-- [ ] `p011-a-star`: Find the shortest path through a maze
+- [x] [`p011-a-star`](daily/p011-a-star): Find the shortest path through a maze (2027-01-01)
 - [ ] `p012-genetic-algorithm`: Evolve a solution to the knapsack problem
 
 ## Level 3: Stronger models

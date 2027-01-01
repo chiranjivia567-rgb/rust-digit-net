@@ -43,5 +43,9 @@ name = "p010-pca"
 version = "0.1.0"
 
 [[package]]
+name = "p011-a-star"
+version = "0.1.0"
+
+[[package]]
 name = "rust-digit-net"
 version = "0.1.0"
