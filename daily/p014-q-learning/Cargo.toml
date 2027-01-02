@@ -1,0 +1,8 @@
+[package]
+name = "p014-q-learning"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Q-learning on a slippery grid world, checked against the exact best policy"
+
+[dependencies]

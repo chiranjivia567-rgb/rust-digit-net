@@ -55,5 +55,9 @@ name = "p013-random-forest"
 version = "0.1.0"
 
 [[package]]
+name = "p014-q-learning"
+version = "0.1.0"
+
+[[package]]
 name = "rust-digit-net"
 version = "0.1.0"
