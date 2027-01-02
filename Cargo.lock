@@ -59,5 +59,9 @@ name = "p014-q-learning"
 version = "0.1.0"
 
 [[package]]
+name = "p015-tf-idf-search"
+version = "0.1.0"
+
+[[package]]
 name = "rust-digit-net"
 version = "0.1.0"

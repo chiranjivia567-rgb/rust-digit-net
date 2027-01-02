@@ -30,7 +30,7 @@ cargo run --release -p p001-linear-regression
 
 - [x] [`p013-random-forest`](daily/p013-random-forest): Many trees voting together (2027-01-02)
 - [x] [`p014-q-learning`](daily/p014-q-learning): Learn to cross a grid world by trial and error (2027-01-02)
-- [ ] `p015-tf-idf-search`: A small search engine
+- [x] [`p015-tf-idf-search`](daily/p015-tf-idf-search): A small search engine (2027-01-02)
 - [ ] `p016-ngram-language-model`: Smoothing and perplexity
 - [ ] `p017-simulated-annealing`: The travelling salesman problem
 - [ ] `p018-linear-svm`: Classify with the widest margin
